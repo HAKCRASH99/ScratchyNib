@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goodbye for Now: We’ll See You Again Soon</title>
+    
+    <link rel="icon" type="image/png" sizes="16x16" href="/Images/logo/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/Images/logo/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="/Images/logo/favicon-32x32.png">
+    <link rel="shortcut icon" href="/Images/logo/favicon.ico" type="image/x-icon">
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="/Images/logo/apple-touch-icon.png">
+    
+    <link rel="icon" type="image/png" sizes="192x192" href="/Images/logo/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/Images/logo/android-chrome-512x512.png">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body, html {
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #333;
+            color: #d3bc71;
+            font-family: 'Cinzel', serif;
+        }
+        .card {
+            width: 350px;
+            text-align: center;
+            padding: 30px;
+            background-color: #333;
+            color: #d3bc71;
+            border: 1px solid #d3bc71;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+            border-radius: 12px;
+        }
+        .card h5 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        .btn-danger, .btn-secondary {
+            font-weight: 600;
+            font-family: 'Cinzel', serif;
+            border: none;
+            border-radius: 5px;
+            width: 45%;
+            padding: 10px;
+            font-size: 15px;
+            color: #333;
+        }
+        .btn-danger {
+            background-color: #d3bc71;
+        }
+        .btn-secondary {
+            background-color: #d3bc71;
+        }
+        .btn-danger:hover, .btn-secondary:hover {
+            background-color: #b8a55f;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h5>Are you sure you want to logout?</h5>
+    <div class="d-flex justify-content-around">
+        <button class="btn btn-danger" onclick="confirmLogout()">Confirm Logout</button>
+        <button class="btn btn-secondary" onclick="goBack()">Back</button>
+    </div>
+</div>
+
+<script>
+    // Function to handle logout confirmation
+    function confirmLogout() {
+        // Remove the userName from localStorage
+        localStorage.removeItem('userName');
+        
+        // Redirect to the home page
+        window.location.href = '/index.html';
+    }
+
+    // Function to go back to the home page
+    function goBack() {
+        window.location.href = '/index.html';
+    }
+</script>
+
+</body>
+</html>

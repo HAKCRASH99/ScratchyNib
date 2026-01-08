@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ink & Line: Master the Strokes</title>
+    
+    <link rel="icon" type="image/png" sizes="16x16" href="/Images/logo/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/Images/logo/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="/Images/logo/favicon-32x32.png">
+    <link rel="shortcut icon" href="/Images/logo/favicon.ico" type="image/x-icon">
+    
+    <link rel="apple-touch-icon" sizes="180x180" href="/Images/logo/apple-touch-icon.png">
+    
+    <link rel="icon" type="image/png" sizes="192x192" href="/Images/logo/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/Images/logo/android-chrome-512x512.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+     @import url(https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap);@import url(https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap);@import url(https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap);@import url(https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&display=swap);@import url(https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap);@import url(https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400..700;1,400..700&display=swap);*{margin:0%;padding:0%;box-sizing:border-box;font-family:'Cinzel'}.game{background:linear-gradient(to bottom right,#2c3e50,#ecf0f1);height:auto}canvas{border:2px solid #333;background-color:#fff;background-image:url('/Images/pngwing.com\ \(14\).png');background-size:contain;background-repeat:no-repeat;background-position:center;background-blend-mode:multiply;width:900px!important;opacity:.4}@media(max-width :991px){canvas{margin-top:240px;width:300px!important;height:300px!important}.alat{display:block!important}.game{height:200vh!important}}.controls{display:flex;margin-bottom:10px}.canva{width:600px;height:500px}@media(max-width :991px){canvas{margin-top:18 0}.bc{height:60vh!important}.sidebar{background-color:rgb(174 174 174 / .15)!important;backdrop-filter:blur(10px)!important}}@media(max-width :1200px){.chota{font-size:15px!important}}.dropdown-menu{display:none;opacity:0;transition:opacity 0.3s ease-in-out;position:absolute;top:100%;left:0;width:100%;z-index:1000}.nav-item.dropdown:hover .dropdown-menu{display:block;opacity:1}.dropdown-menu:hover{display:block;opacity:1}.log{font-size:20px;transition:background-color 0.3s ease,transform 0.3s ease}.ct{font-size:20px;transition:background-color 0.3s ease,transform 0.3s ease}.ct:hover{background-color:white!important;color:black!important;box-shadow:0 4px 10px rgb(255 255 255 / .2)!important}.log:hover{background-color:white!important;color:black!important;box-shadow:0 4px 10px rgb(255 255 255 / .2)!important}.nav-link{color:#F7F7F7!important}.nav-link:hover{color:#fff;text-shadow:0 0 8px #D4AF37}.dropdown-menu{background-color:#f8f9fa;border:1px solid #ccc}.dropdown-item:hover{background-color:#d4af37!important;color:#fff;border-radius:5px!important}.toast{visibility:hidden;min-width:250px;margin:auto;background-color:#333;color:gold;text-align:center;border-radius:5px;padding:1rem;position:fixed;z-index:1;left:50%;bottom:20px;transform:translateX(-50%);font-family:'Cinzel',serif;font-size:1.2rem}.toast.show{visibility:visible;animation:fadeInOut 3s ease}@keyframes fadeInOut{0%,100%{opacity:0}10%,90%{opacity:1}}
+    </style>
+</head>
+<body>
+    <div class="game" >
+    <div class="container-fluid ">
+        <div class="row">
+          <div class="col-lg-2 col-md-12 col-sm-12 order-1 order-md-1 order-sm-1 " style="display: flex; flex-direction: column; min-height: 15vh; background-color:#333;    ">
+           <button class="btn btn-dark mt-3 w-50" type="button" data-bs-toggle="collapse" data-bs-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample">
+            <i class="fa-solid fa-bars"></i>
+              </button>
+              <div class="collapse" id="collapseExample">
+            <nav id="navbar" class="navbar navbar-expand-lg navbar-dark " >
+           
+                <div class="container-fluid d-flex flex-lg-column  mt-1" style="min-height: 60px;">
+                    <!-- logo -->
+                    <a class="navbar-brand fs-3 text-center fw-semibold" href="#" style="color: #e0e1c2;"><img src="/Images/logo/file.png" width="120" alt=""></a>
+                    <!-- toggle btn -->
+                    <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <!-- sidebar -->
+                    <div class="sidebar offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar"
+                        aria-labelledby="offcanvasNavbarLabel" >
+                        <!-- sidebar header -->
+                        <div class="offcanvas-header text-white border-bottom">
+                    
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel"><a class="navbar-brand fs-3" href="#">Scratchy<span class="text-warning fw-bold fs-2">Nib</span></a></h5>
+                            <button type="button" class="btn-close bg-light " data-bs-dismiss="offcanvas"
+                                aria-label="Close"></button>
+                        </div>
+                        <div class="offcanvas-body p-3 gap-5 d-flex flex-column justify-content-center align-items-center"   >
+                            <ul class="navbar-nav d-flex flex-column">
+                                <li class="nav-item">
+                                    <a class="nav-link " aria-current="page" href="/index.html">Home</a>
+                                </li>
+                                <li class="nav-item ">
+                                    <a class="nav-link" href="/Pages/about.html">About</a>
+                                </li>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link fw-bold active" href="/Pages/tracer.html" style=" color:#d3bc71 !important;" >Ink & Pen</a>
+                                </li>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle"  href="/Pages/design.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                        Designs
+                                    </a>
+                                    <div class="dropdown-menu  " style=" background-color: transparent ; border: none;" aria-labelledby="navbarDropdown" >
+                                     
+                                <ul class="dropdown-menu mob-d"  >
+                                    <li><a class="dropdown-item" href="/Pages/design.html#mod ">Styles </a></li>
+                                    <li><a class="dropdown-item" href="/Pages/design.html#">Templates</a></li>
+                                    <li><a class="dropdown-item" href="/Pages/design.html">Tools</a></li>
+                                    <li><a class="dropdown-item" href="/Pages/design.html">Workshops</a></li>
+    
+                                </ul>
+                                    </div>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle"  href="/Pages/gallery.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                        Gallery
+                                    </a>
+                                    <div class="dropdown-menu  " style=" background-color: transparent ; border: none;" aria-labelledby="navbarDropdown" >
+                                    
+        
+                                <ul class="dropdown-menu mob-d "  >
+                                    <li><a class="dropdown-item" href="/Pages/gallery.html">Arabic </a></li>
+                                    <li><a class="dropdown-item" href="/Pages/gallery.html">Indic </a></li>
+                                    <li><a class="dropdown-item" href="/Pages/gallery.html">Greek</a></li>
+    
+                                </ul>
+                                    </div>
+                                </li>
+                            </ul>
+    
+                            <div class="login d-flex flex-column align-items-center gap-2 " >
+                                <a href="/Pages/login.html" id="" class="log text-white text-decoration-none  px-4 py-2  rounded-5  "
+                                    data-bs-toggle="modal" data-bs-target="#staticBackdrop" style="    background-color: #B5B687;
+                                    color: white;
+                                "><i class="fa-solid fa-right-to-bracket"></i></a>
+                                <a href="/Pages/contact.html" class="ct text-dark  text-decoration-none  px-4 py-2  "
+                                   style="background-color: #D4AF37; border-radius: 50px;" ><i class="fa-solid fa-phone"></i></a>
+    <!--                                 
+                                <a href="store.html" class="ct text-dark  text-decoration-none  px-4 py-2  "
+                                   style="background-color: #B5B687; border-radius: 50px;" ><img src="/Images/cart-icon.png" width="38" alt=""></a> -->
+                                    
+                                 
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    
+            </nav>
+        </div>
+          </div>
+          <div class="col-lg-2 col-md-12 col-sm-12 order-2  d-flex flex-lg-column flex-sm-row align-items-center" style="min-height: 5vh; background-color: #6b6b6b; box-shadow: 2px 2px 5px ; ">
+<div class="container " style="margin-top: 50px;">       
+            <a class="navbar-brand  text-center fw-bold chota" href="#" style="color:white; font-size: 20px;">Trace The Font</a>
+            <div class="controls d-flex flex-column mt-5 gap-3 text-center text-white fw-bold">
+                <button onclick="clearCanvas()">Clear</button>
+                <label for="lineWidth">Line Width:</label>
+                <select id="lineWidth" onchange="changeLineWidth()">
+                    <option value="2">Thin</option>
+                    <option value="5" selected>Medium</option>
+                    <option value="10">Thick</option>
+                </select>
+                <label for="colorPicker">Color:</label>
+                <center><input type="color" id="colorPicker" value="#333" onchange="changeColor()"></center>
+                <button onclick="nextRound()">Done</button> <!-- Button to proceed to the next round -->
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-8 col-md-12 col-sm-12 order-3 order-md-2 order-sm-2 bc" style="height: 100vh; display: flex; justify-content: center; align-items: center;">
+            <canvas id="calligraphyCanvas" class="canva" style="border: 1px solid #333;"></canvas>
+            <p class="alat" style="display: none;">In progress for small devices !</p>
+        </div>
+        </div>
+      </div>
+   
+      <div id="toast" class="toast">
+        🎉 You have completed all rounds! 🎉
+    </div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<script>
+       const canvas = document.getElementById('calligraphyCanvas');
+const ctx = canvas.getContext('2d');
+
+canvas.width = canvas.parentElement.clientWidth;
+canvas.height = canvas.parentElement.clientHeight;
+
+let drawing = false;
+let prevX = 0;
+let prevY = 0;
+let lineWidth = 5;
+let color = '#333';
+let round = 1;
+
+ctx.lineWidth = lineWidth;
+ctx.strokeStyle = color;
+ctx.lineCap = 'round';
+
+function startPosition(e) {
+    drawing = true;
+    const { x, y } = getEventPosition(e);
+    [prevX, prevY] = [x, y];
+}
+
+function endPosition() {
+    drawing = false;
+    ctx.beginPath();
+}
+
+function draw(e) {
+    if (!drawing) return;
+
+    const { x, y } = getEventPosition(e);
+    ctx.beginPath();
+    ctx.moveTo(prevX, prevY);
+    ctx.lineTo(x, y);
+    ctx.stroke();
+    [prevX, prevY] = [x, y];
+}
+
+function clearCanvas() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+}
+
+function changeLineWidth() {
+    lineWidth = document.getElementById('lineWidth').value;
+    ctx.lineWidth = lineWidth;
+}
+
+function changeColor() {
+    color = document.getElementById('colorPicker').value;
+    ctx.strokeStyle = color;
+}
+function nextRound() {
+    let previousBackground = canvas.style.backgroundImage;
+    canvas.style.backgroundImage = 'none';
+
+    setTimeout(() => {
+        canvas.style.backgroundImage = previousBackground;
+
+        round++;
+        switch (round) {
+            case 2:
+                canvas.style.backgroundImage = "url('/Images/greek.png')";
+                canvas.style.opacity = 0.3;
+                break;
+            case 3:
+                canvas.style.backgroundImage = "url('/Images/habibi.png')";
+                canvas.style.opacity = 0.3;
+                break;
+            case 4:
+                canvas.style.backgroundImage = "url('/Images/pizza.png')";
+                canvas.style.opacity = 0.3;
+                break;
+            case 5:
+                canvas.style.backgroundImage = "url('/Images/hh.png')";
+                canvas.style.opacity = 0.5;
+                break;
+            default:
+                showCompletionToast();
+                break;
+        }
+    }, 2000); 
+}
+
+// Function to display the toast and redirect after completion
+function showCompletionToast() {
+    const toast = document.getElementById('toast');
+    toast.classList.add('show');
+
+    // Redirect to index.html after toast shows for 3 seconds
+    setTimeout(() => {
+        toast.classList.remove('show');
+        window.location.href = '../index.html';
+    }, 3000);
+}
+
+// Get the position of the event (for both mouse and touch events)
+function getEventPosition(e) {
+    let x, y;
+    if (e.type.includes('touch')) {
+        x = e.touches[0].clientX - canvas.offsetLeft;
+        y = e.touches[0].clientY - canvas.offsetTop;
+    } else {
+        x = e.clientX - canvas.offsetLeft;
+        y = e.clientY - canvas.offsetTop;
+    }
+    return { x, y };
+}
+
+// Event listeners for mouse events
+canvas.addEventListener('mousedown', startPosition);
+canvas.addEventListener('mouseup', endPosition);
+canvas.addEventListener('mousemove', draw);
+
+// Event listeners for touch events
+canvas.addEventListener('touchstart', startPosition);
+canvas.addEventListener('touchend', endPosition);
+canvas.addEventListener('touchmove', draw);
+
+window.addEventListener('resize', () => {
+    canvas.width = canvas.parentElement.clientWidth;
+    canvas.height = canvas.parentElement.clientHeight;
+});
+
+</script>   
+</body>
+</html>
